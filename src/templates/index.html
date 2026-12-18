@@ -3,9 +3,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#123630">
+    <meta name="theme-color" content="#ffffff">
     <title>{{name}} · {{title}} | Curriculum Vitae</title>
-    <meta name="description" content="{{name}} ({{title}}), {{profile.title}}. {{profile.organization}}. Experience, education, and publications.">
+    <meta name="description" content="{{name}} ({{title}}), {{profile.title}}. {{profile.organization}}. Publications, experience, and education.">
+    <link rel="canonical" href="https://sunytony.github.io/">
     <link rel="icon" href="favicon.ico">
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -15,38 +16,64 @@
     <div class="frame masthead-inner">
         <a class="brand" href="#top" aria-label="{{name}}, back to top">
             <span class="monogram" aria-hidden="true">{{initials}}</span>
-            <span>Curriculum Vitae</span>
+            Curriculum vitae
         </a>
         <nav aria-label="CV sections">
+            <a href="#publications">Publications</a>
             <a href="#experience">Experience</a>
             <a href="#education">Education</a>
-            <a href="#publications">Publications</a>
         </nav>
-        <button class="print-button" type="button" hidden onclick="window.print()">
-            <span class="print-icon" aria-hidden="true"></span>Print CV
-        </button>
+        <button class="print-button" type="button" hidden onclick="window.print()">Print CV</button>
         <script>document.querySelector('.print-button').hidden = false;</script>
     </div>
 </header>
-<main id="main">
-    <header class="hero">
-        <div class="frame hero-inner">
-            <div class="hero-art" aria-hidden="true"></div>
-            <div class="identity">
-                <p class="native-name" lang="ko">{{title}}</p>
-                <h1>{{name}}</h1>
-                <p class="role">{{profile.title}}</p>
-                <p class="affiliation">{{profile.organization}}</p>
-                <div class="contacts">
-                    <a href="mailto:{{email}}"><span class="mail-icon" aria-hidden="true"></span>{{email}}</a>
-                    <a href="{{github}}">GitHub <span aria-hidden="true">↗</span><span class="print-only"> · {{github}}</span></a>
-                </div>
-            </div>
+<main class="frame layout" id="main">
+    <header class="profile">
+        <h1>{{name}}</h1>
+        <p class="native-name" lang="ko">{{title}}</p>
+        <div class="position">
+            <p class="role">{{profile.title}}</p>
+            <p class="affiliation">{{profile.organization}}</p>
+        </div>
+        <div class="research">
+            <h2>Research interests</h2>
+            <ul>
+                {{#each interests}}<li>{{this}}</li>{{/each}}
+            </ul>
+        </div>
+        <div class="contacts">
+            <a href="mailto:{{email}}">{{email}}</a>
+            <a href="{{github}}">GitHub <span aria-hidden="true">↗</span><span class="print-only"> · {{github}}</span></a>
         </div>
     </header>
-    <div class="frame sections">
-        {{#*inline "timeline"}}
-        <ol class="timeline">
+    <div class="sections">
+        <section class="cv-section" id="publications" aria-labelledby="publications-heading">
+            <h2 id="publications-heading">Publications</h2>
+            <ol class="papers">
+                {{#each publication}}
+                <li class="paper{{#if url}} linked-paper{{/if}}">
+                    <div class="paper-meta">
+                        <span class="date">{{date}}</span>
+                        {{#if url}}<span class="journal">{{venue}}</span>{{/if}}
+                    </div>
+                    <h3{{#if language}} lang="{{language}}"{{/if}}>
+                        {{#if url}}<a href="{{url}}">{{header}} <span class="external" aria-hidden="true">↗</span></a>{{else}}{{header}}{{/if}}
+                    </h3>
+                    {{#if translation}}<p class="translation" lang="ko">{{translation}}</p>{{/if}}
+                    <p class="authors">{{authors}}</p>
+                    {{#unless url}}<p class="venue"><cite>{{venue}}</cite>{{#if location}} · {{location}}{{/if}}</p>{{/unless}}
+                    {{#if doi}}<p class="doi"><a href="https://doi.org/{{doi}}">DOI {{doi}}</a></p>{{/if}}
+                    {{#if skills}}
+                    <ul class="topics" aria-label="Research topics">
+                        {{#each skills}}<li>{{this}}</li>{{/each}}
+                    </ul>
+                    {{/if}}
+                </li>
+                {{/each}}
+            </ol>
+        </section>
+        {{#*inline "entries"}}
+        <ol class="entries">
             {{#each this}}
             <li class="entry">
                 <div class="entry-heading">
@@ -61,36 +88,17 @@
         {{/inline}}
         <section class="cv-section" id="experience" aria-labelledby="experience-heading">
             <h2 id="experience-heading">Experience</h2>
-            {{> timeline experience}}
+            {{> entries experience}}
         </section>
         <section class="cv-section" id="education" aria-labelledby="education-heading">
             <h2 id="education-heading">Education</h2>
-            {{> timeline education}}
-        </section>
-        <section class="cv-section" id="publications" aria-labelledby="publications-heading">
-            <h2 id="publications-heading">Publications</h2>
-            <ol class="papers">
-                {{#each publication}}
-                <li class="paper">
-                    <p class="date">{{date}}</p>
-                    <h3{{#if language}} lang="{{language}}"{{/if}}>{{header}}</h3>
-                    {{#if translation}}<p class="translation" lang="ko">{{translation}}</p>{{/if}}
-                    <p class="authors">{{authors}}</p>
-                    <p class="venue"><cite>{{venue}}</cite>{{#if location}} · {{location}}{{/if}}</p>
-                    {{#if skills}}
-                    <ul class="topics" aria-label="Research topics">
-                        {{#each skills}}<li>{{this}}</li>{{/each}}
-                    </ul>
-                    {{/if}}
-                </li>
-                {{/each}}
-            </ol>
+            {{> entries education}}
         </section>
     </div>
 </main>
 <footer class="frame footer">
     <span>Updated {{updated}}</span>
-    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    <a href="#top">Back to top ↑</a>
 </footer>
 </body>
 </html>

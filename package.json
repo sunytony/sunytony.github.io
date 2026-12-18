@@ -11,7 +11,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sunytony/online-cv.git"
+    "url": "git+https://github.com/sunytony/sunytony.github.io.git"
   },
   "keywords": [
     "cv",
@@ -22,7 +22,7 @@
   "bugs": {
     "url": "https://github.com/sneas/cv-project/issues"
   },
-  "homepage": "https://sunytony.github.io/online-cv",
+  "homepage": "https://sunytony.github.io/",
   "devDependencies": {
     "chokidar-cli": "^3.0.0",
     "dayjs": "^1.11.4",

@@ -3,7 +3,7 @@ const currentStudy = {
   title: 'Ph.D. Student in Cybersecurity',
   organization: 'School of Cybersecurity, Korea University',
   period: 'Sep. 2023 – Present',
-  contents: 'Advisor: Prof. Wonjun Lee'
+  contents: 'Advisor: Prof. Sangjin Lee'
 };
 
 module.exports = {
@@ -11,6 +11,7 @@ module.exports = {
   initials: 'SY',
   title: '윤승민',
   profile: currentStudy,
+  interests: ['Offensive security', 'Vulnerability research', 'Artificial intelligence'],
   email: 'smyoon99@korea.ac.kr',
   github: 'https://github.com/sunytony',
   experience: [
@@ -23,7 +24,7 @@ module.exports = {
       title: 'Research Intern',
       organization: 'Network and Security Research Lab, Korea University',
       period: 'Mar. 2021 – Mar. 2022',
-      contents: 'Advisor: Prof. Wonjun Lee'
+      contents: 'Advisor: Prof. Sangjin Lee'
     },
     {
       title: '9th Best of Best',
@@ -45,6 +46,14 @@ module.exports = {
     }
   ],
   publication: [
+    {
+      header: 'PhishTraffic: Toward Robust Phishing Detection Using URL, Content, and Traffic Features',
+      authors: 'Seungmin Yoon and Sangjin Lee',
+      venue: 'IEEE Access',
+      date: '2026',
+      doi: '10.1109/ACCESS.2026.3764343',
+      url: 'https://ieeexplore.ieee.org/document/11845794'
+    },
     {
       header: 'Modulation Agnostic RF Fingerprinting for Physical Layer Device Verification',
       translation: '물리 계층 디바이스 검증을 위한 변조 방식에 무관한 RF Fingerprinting 기법 연구',
