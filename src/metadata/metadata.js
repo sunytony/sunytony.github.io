@@ -46,7 +46,8 @@ module.exports = {
       venue: 'IEEE Access',
       date: '2026',
       doi: '10.1109/ACCESS.2026.3764343',
-      url: 'https://ieeexplore.ieee.org/document/11845794'
+      url: 'https://ieeexplore.ieee.org/document/11845794',
+      skills: ['Encrypted traffic classification', 'machine learning', 'phishing detection', 'web security']
     },
     {
       header: 'Modulation Agnostic RF Fingerprinting for Physical Layer Device Verification',
