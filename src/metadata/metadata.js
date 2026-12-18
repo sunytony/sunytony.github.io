@@ -21,12 +21,6 @@ module.exports = {
       period: 'Aug. 2022 – Present'
     },
     {
-      title: 'Research Intern',
-      organization: 'Network and Security Research Lab, Korea University',
-      period: 'Mar. 2021 – Mar. 2022',
-      contents: 'Advisor: Prof. Sangjin Lee'
-    },
-    {
       title: '9th Best of Best',
       organization: 'Korea Information Technology Research Institute (KITRI)',
       period: 'Jul. 2020 – Mar. 2021',

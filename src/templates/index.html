@@ -51,18 +51,17 @@
             <h2 id="publications-heading">Publications</h2>
             <ol class="papers">
                 {{#each publication}}
-                <li class="paper{{#if url}} linked-paper{{/if}}">
-                    <div class="paper-meta">
-                        <span class="date">{{date}}</span>
-                        {{#if url}}<span class="journal">{{venue}}</span>{{/if}}
-                    </div>
+                <li class="paper">
+                    <p class="date">{{date}}</p>
                     <h3{{#if language}} lang="{{language}}"{{/if}}>
                         {{#if url}}<a href="{{url}}">{{header}} <span class="external" aria-hidden="true">↗</span></a>{{else}}{{header}}{{/if}}
                     </h3>
                     {{#if translation}}<p class="translation" lang="ko">{{translation}}</p>{{/if}}
                     <p class="authors">{{authors}}</p>
-                    {{#unless url}}<p class="venue"><cite>{{venue}}</cite>{{#if location}} · {{location}}{{/if}}</p>{{/unless}}
-                    {{#if doi}}<p class="doi"><a href="https://doi.org/{{doi}}">DOI {{doi}}</a></p>{{/if}}
+                    <p class="venue">
+                        <cite>{{venue}}</cite>{{#if location}} · {{location}}{{/if}}
+                        {{#if doi}} · <a href="https://doi.org/{{doi}}">DOI {{doi}}</a>{{/if}}
+                    </p>
                     {{#if skills}}
                     <ul class="topics" aria-label="Research topics">
                         {{#each skills}}<li>{{this}}</li>{{/each}}
