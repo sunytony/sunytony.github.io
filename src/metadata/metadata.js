@@ -1,89 +1,74 @@
+
+const currentStudy = {
+  title: 'Ph.D. Student in Cybersecurity',
+  organization: 'School of Cybersecurity, Korea University',
+  period: 'Sep. 2023 – Present',
+  contents: 'Advisor: Prof. Wonjun Lee'
+};
+
 module.exports = {
   name: 'Seungmin Yoon',
+  initials: 'SY',
   title: '윤승민',
-  updated: 'June 23, 2023',
-  facts: {
-    'Github': `<a href="https://github.com/sunytony"></i>Github</a>`,
-    'Email': '<a href="mailto:wil64@yahoo.com"><i class="fa fa-envelope fact-icon"></i>smyoon99@korea.ac.kr</a>'
-  },
-  // skills: [
-  //   ['Comedy', 100],
-  //   ['Love', 100],
-  //   ['Theater', 100],
-  //   ['Tragedy', 100],
-  //   ['Poetry', 100],
-  //   ['Erotic', 75],
-  //   ['Sonnets', 100],
-  //   ['Plays', 100],
-  //   ['Writing', 100],
-  //   ['Directing', 75],
-  //   ['Literature', 100],
-  //   ['Influence', 100],
-  // ],
+  profile: currentStudy,
+  email: 'smyoon99@korea.ac.kr',
+  github: 'https://github.com/sunytony',
   experience: [
     {
-      title: 'Cyber Operations Command, Republic of Korea Armed Forces',
-      period: 'Aug. 2022 - Present',
-      contents: `
-`
+      title: 'Cyber Operations Command',
+      organization: 'Republic of Korea Armed Forces',
+      period: 'Aug. 2022 – Present'
     },
     {
-      title: 'Research Intern in Network and Security Research lab, Korea University',
-      period: 'Mar. 2021 - Mar. 2022',
-      contents: `
-Advisor: Prof. Wonjun Lee
-`
+      title: 'Research Intern',
+      organization: 'Network and Security Research Lab, Korea University',
+      period: 'Mar. 2021 – Mar. 2022',
+      contents: 'Advisor: Prof. Wonjun Lee'
     },
     {
-      title: '9th Best of Best at Korea Information Technology Research Institute (KITRI)',
-      period: 'Jul. 2020 - Mar. 2021',
-      contents: `
-Research topic: Client-Side Attack on Live Streaming Services Using Grid computing
-`
+      title: '9th Best of Best',
+      organization: 'Korea Information Technology Research Institute (KITRI)',
+      period: 'Jul. 2020 – Mar. 2021',
+      contents: 'Research topic: Client-Side Attack on Live Streaming Services Using Grid computing'
+    }
+  ],
+  education: [
+    currentStudy,
+    {
+      title: 'B.E. in Dept. of Cyber Defense',
+      organization: 'Division of Information Security, Korea University',
+      period: 'Mar. 2018 – Feb. 2022'
+    },
+    {
+      title: 'Daejeon Science High School',
+      period: 'Mar. 2015 – Feb. 2018'
     }
   ],
   publication: [
     {
-      header: 'Modulation Agnostic RF Fingerprinting for Physical Layer Device Verification(물리 계층 디바이스 검증을 위한 변조 방식에 무관한 RF Fingerprinting 기법 연구)',
-      skills: ['Wireless', 'Security', 'RF fingerprinting'],
-      contents: `
-Seungmin Yoon, Sunjae Kim, and Wonjun Lee, Modulation Agnostic RF Fingerprinting for Physical Layer Device Verification(물리 계층 디바이스 검증을 위한 변조 방식에 무관한 RF Fingerprinting 기법 연구), in Proc. of KIISE Korea Computer Congress 2023 (KIISE KCC 2023), Jeju, Republic of Korea, June 2023
-`
+      header: 'Modulation Agnostic RF Fingerprinting for Physical Layer Device Verification',
+      translation: '물리 계층 디바이스 검증을 위한 변조 방식에 무관한 RF Fingerprinting 기법 연구',
+      authors: 'Seungmin Yoon, Sunjae Kim, and Wonjun Lee',
+      venue: 'KIISE Korea Computer Congress 2023 (KIISE KCC 2023)',
+      location: 'Jeju, Republic of Korea',
+      date: 'June 2023',
+      skills: ['Wireless', 'Security', 'RF fingerprinting']
     },
     {
       header: 'Client-Side Attack on Live-Streaming Services Using Grid Computing',
-      skills: ['Security', 'Live Streaming'],
-      contents: `
-Suhwan Myeong, Sunhong Hwang, Seungmin yoon, Taisic Yun, and Taiho Kim, "Client-Side Attack on Live-Streaming Services Using Grid Computing", in Proc. of Hack In The Box Security Conference 2021 (HITBSecConf2021-Amsterdam), virtual, May 2021
-`
+      authors: 'Suhwan Myeong, Sunhong Hwang, Seungmin Yoon, Taisic Yun, and Taiho Kim',
+      venue: 'Hack In The Box Security Conference 2021 (HITBSecConf2021-Amsterdam)',
+      location: 'Virtual',
+      date: 'May 2021',
+      skills: ['Security', 'Live Streaming']
     },
     {
       header: '그리드 컴퓨팅 기반 실시간 스트리밍 서비스의 보안 위험성 탐구',
-      skills: ['Security', 'Live Streaming'],
-      contents: `
-Taiho Kim, Taisic Yun, Seungmin yoon, Suhwan Myeong, Sunhong Hwang, and Sangjin Lee, "그리드 컴퓨팅 기반 실시간 스트리밍 서비스의 보안 위험성 탐구", in Proc. of KIISC Conference on Information Security and Cryptography-Winter 2020 (KIISC CISC-W'20), Nov 2020
-`
-    }
-  ],
-  education: [
-    {
-      title: 'Ph.D. Student in Cybersecurity, School of Cybersecurity, Korea University',
-      period: 'Sep. 2023 - Present',
-      contents: `
-Advisor: Prof. Wonjun Lee
-`
-    },
-    {
-      title: 'B.E. in Dept. of Cyber Defense, Division of Information Security, Korea University',
-      period: 'Mar. 2018 - Feb. 2022',
-      contents: `
-`
-    },
-    {
-      title: 'Daejeon Science High School',
-      period: 'Mar. 2015 - Feb. 2018',
-      contents: `
-`
+      language: 'ko',
+      authors: 'Taiho Kim, Taisic Yun, Seungmin Yoon, Suhwan Myeong, Sunhong Hwang, and Sangjin Lee',
+      venue: "KIISC Conference on Information Security and Cryptography-Winter 2020 (KIISC CISC-W'20)",
+      date: 'Nov. 2020',
+      skills: ['Security', 'Live Streaming']
     }
   ]
 };

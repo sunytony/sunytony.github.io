@@ -1,11 +1,11 @@
 # The Curriculum Vitae Template
 
-You are a fantastic developer. Keep your CV on GitHub. Host it on GitHub Pages. Have both HTML and PDF versions automatically generated and consistent.
+You are a fantastic developer. Keep your CV on GitHub. Host it on GitHub Pages. Use **Print CV** to print the same content or save it as a PDF.
 
 ## What does this project do?
 
 * Helps you to manage your CV as a web app (HTML + CSS + JS).
-* Automatically generates and publishes HTML and PDF version on every push to `main`.
+* Builds the CV and publishes the contents of `dist` on every push to `main`.
 
 Demo: [http://sneas.github.io/cv-template](http://sneas.github.io/cv-template).
 
@@ -22,7 +22,7 @@ The idea behind **The Curriculum Vitae Template** is to provide anyone with a qu
 1. Create a new repo out of this template by clicking [this link](https://github.com/sneas/cv-template/generate).
 1. Clone the newly created repo.
 1. Install project dependencies with `npm install`.
-1. Run `npm run deploy` to initialize `gh-pages`. This is a one time action. Further deployments will be initiated by GitHub Actions on every push to `main`.
+1. In the repository settings, select **Pages → Source → GitHub Actions**. The workflow publishes the site on pushes to `main`.
 
 ## Usage
 
