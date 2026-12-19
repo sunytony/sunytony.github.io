@@ -82,6 +82,7 @@
                     <span class="date">{{period}}</span>
                 </div>
                 {{#if organization}}<p class="organization">{{organization}}</p>{{/if}}
+                {{#if organizer}}<p class="notes"><strong>Organizer</strong> · {{organizer}}</p>{{/if}}
                 {{#if contents}}<div class="notes">{{{markdown contents}}}</div>{{/if}}
             </li>
             {{/each}}
