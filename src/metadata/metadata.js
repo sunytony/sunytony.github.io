@@ -43,12 +43,14 @@ module.exports = {
     {
       title: 'CyberNet 2026',
       organization: '1st place (team)',
-      period: 'Oct. 2026'
+      period: 'Oct. 2026',
+      contents: 'Hosted by the Netherlands Defence Cyber Command (DCC)'
     },
     {
       title: 'Cyber Conflict Exercise (CCE 2023)',
       organization: '1st place, Public Sector Division (team)',
-      period: 'Jul. 2023'
+      period: 'Jul. 2023',
+      contents: 'Hosted by the Republic of Korea’s National Intelligence Service (NIS)'
     }
   ],
   academicService: [
