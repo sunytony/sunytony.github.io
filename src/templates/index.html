@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#ffffff">
     <title>{{name}} · {{title}} | Curriculum Vitae</title>
-    <meta name="description" content="{{name}} ({{title}}), {{profile.title}}. {{profile.organization}}. Publications, experience, and education.">
+    <meta name="description" content="{{name}} ({{title}}), {{profile.title}}. {{profile.organization}}. Publications, experience, education, awards, and academic service.">
     <link rel="canonical" href="https://sunytony.github.io/">
     <link rel="icon" href="favicon.ico">
     <link rel="stylesheet" href="styles.css">
@@ -22,6 +22,8 @@
             <a href="#publications">Publications</a>
             <a href="#experience">Experience</a>
             <a href="#education">Education</a>
+            <a href="#awards">Awards</a>
+            <a href="#academic-service">Service</a>
         </nav>
         <button class="print-button" type="button" hidden onclick="window.print()">Print CV</button>
         <script>document.querySelector('.print-button').hidden = false;</script>
@@ -92,6 +94,14 @@
         <section class="cv-section" id="education" aria-labelledby="education-heading">
             <h2 id="education-heading">Education</h2>
             {{> entries education}}
+        </section>
+        <section class="cv-section" id="awards" aria-labelledby="awards-heading">
+            <h2 id="awards-heading">Awards</h2>
+            {{> entries awards}}
+        </section>
+        <section class="cv-section" id="academic-service" aria-labelledby="academic-service-heading">
+            <h2 id="academic-service-heading">Academic service</h2>
+            {{> entries academicService}}
         </section>
     </div>
 </main>

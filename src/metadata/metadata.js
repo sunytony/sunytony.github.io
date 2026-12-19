@@ -39,6 +39,25 @@ module.exports = {
       period: 'Mar. 2015 – Feb. 2018'
     }
   ],
+  awards: [
+    {
+      title: 'CyberNet 2026',
+      organization: '1st place (team)',
+      period: 'Oct. 2026'
+    },
+    {
+      title: 'Cyber Conflict Exercise (CCE 2023)',
+      organization: '1st place, Public Sector Division (team)',
+      period: 'Jul. 2023'
+    }
+  ],
+  academicService: [
+    {
+      title: 'Reviewer',
+      organization: 'The ACM Web Conference (WWW ’26)',
+      period: '2026'
+    }
+  ],
   publication: [
     {
       header: 'PhishTraffic: Toward Robust Phishing Detection Using URL, Content, and Traffic Features',
